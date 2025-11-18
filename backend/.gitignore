@@ -1,0 +1,45 @@
+
+# customer-support-agent/backend/.gitignore
+
+# Python Virtual Environment
+venv/
+.venv/ # Common alternative name
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod] # .pyc, .pyo, .pyd
+
+# Egg info
+*.egg-info/
+*.egg
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+
+# Unit test / coverage reports
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Environment variables file (if you weren't already ignoring it at the root)
+# .env # Usually good to ignore, but your .env is specific to backend here
+
+# SQLite databases (if you were to use one for local dev)
+*.sqlite3
+*.db
+
+# Log files specific to backend
+*.log
+logs/
+
+# Data files that should not be committed (if any, besides the ones already in data/)
+# For example, if you had large datasets or user-specific data locally.
+# data/large_dataset.csv
